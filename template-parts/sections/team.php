@@ -1,0 +1,4 @@
+<?php
+// Team section template
+?>
+

@@ -1,0 +1,13 @@
+{
+  "name": "project-architecture",
+  "version": "1.0.0",
+  "description": "WordPress theme with organized architecture",
+  "scripts": {
+    "sass": "sass sass/main.scss css/main.css",
+    "sass:watch": "sass --watch sass/main.scss css/main.css"
+  },
+  "devDependencies": {
+    "sass": "^1.69.0"
+  }
+}
+

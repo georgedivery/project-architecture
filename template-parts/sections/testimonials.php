@@ -1,0 +1,4 @@
+<?php
+// Testimonials section template
+?>
+

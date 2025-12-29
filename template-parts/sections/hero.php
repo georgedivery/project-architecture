@@ -1,0 +1,4 @@
+<?php
+// Hero section template
+?>
+

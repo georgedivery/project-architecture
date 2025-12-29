@@ -1,0 +1,4 @@
+<?php
+// Features section template
+?>
+

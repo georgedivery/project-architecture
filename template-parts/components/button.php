@@ -1,0 +1,4 @@
+<?php
+// Button component template
+?>
+

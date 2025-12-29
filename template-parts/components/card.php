@@ -1,0 +1,4 @@
+<?php
+// Card component template
+?>
+

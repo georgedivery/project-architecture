@@ -1,0 +1,4 @@
+<?php
+// CTA section template
+?>
+
